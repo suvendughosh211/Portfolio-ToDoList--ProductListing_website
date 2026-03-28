@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To-Do List App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Portfolio</a></li>
+            <li><a href="todo.html">To-Do App</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><button id="themeToggle" class="btn" style="width: auto; padding: 5px 15px;">🌙 Dark Mode</button></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <div class="todo-container">
+            <h2>Task Manager</h2>
+            
+            <!-- Task Stats -->
+            <div class="task-stats">
+                <span>Total: <b id="totalTasks">0</b></span>
+                <span>Completed: <b id="completedTasks">0</b></span>
+                <span>Remaining: <b id="remainingTasks">0</b></span>
+            </div>
+
+            <!-- Search and Filter -->
+            <div class="filters">
+                <input type="text" id="searchInput" placeholder="Search tasks..." onkeyup="filterTasks()">
+                <select id="filterPriority" onchange="filterTasks()">
+                    <option value="all">All Priorities</option>
+                    <option value="high">High</option>
+                    <option value="medium">Medium</option>
+                    <option value="low">Low</option>
+                </select>
+                <select id="filterCategory" onchange="filterTasks()">
+                    <option value="all">All Categories</option>
+                    <option value="work">Work</option>
+                    <option value="personal">Personal</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+            </div>
+
+            <!-- Add Task Form -->
+            <div class="input-group">
+                <input type="text" id="taskInput" placeholder="Add a new task...">
+                <input type="date" id="dueDateInput">
+                <select id="priorityInput">
+                    <option value="low">Low</option>
+                    <option value="medium" selected>Medium</option>
+                    <option value="high">High</option>
+                </select>
+                <select id="categoryInput">
+                    <option value="personal">Personal</option>
+                    <option value="work">Work</option>
+                    <option value="shopping">Shopping</option>
+                    <option value="health">Health</option>
+                    <option value="other">Other</option>
+                </select>
+                <button class="btn" onclick="addTask()">Add</button>
+            </div>
+            
+            <button class="btn clear-all" onclick="clearAllTasks()">Clear All Tasks</button>
+
+            <ul id="taskList">
+                <!-- Tasks will appear here -->
+            </ul>
+        </div>
+    </div>
+
+    <!-- Edit Task Modal -->
+    <div id="editModal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">&times;</span>
+            <h3>Edit Task</h3>
+            <input type="hidden" id="editTaskId">
+            <input type="text" id="editTaskInput" placeholder="Task description">
+            <input type="date" id="editDueDateInput">
+            <select id="editPriorityInput">
+                <option value="low">Low</option>
+                <option value="medium">Medium</option>
+                <option value="high">High</option>
+            </select>
+            <select id="editCategoryInput">
+                <option value="personal">Personal</option>
+                <option value="work">Work</option>
+                <option value="shopping">Shopping</option>
+                <option value="health">Health</option>
+                <option value="other">Other</option>
+            </select>
+            <button class="btn" onclick="saveEdit()">Save Changes</button>
+        </div>
+    </div>
+
+    <script src="todo.js"></script>
+</body>
+</html>

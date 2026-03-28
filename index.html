@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Portfolio</a></li>
+            <li><a href="todo.html">To-Do List</a></li>
+            <li><a href="products.html">Products</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <!-- About Section -->
+        <section id="about" class="hero">
+            <h1>Hello, I'm a Web Developer</h1>
+            <p>I build responsive websites and interactive applications.</p>
+        </section>
+
+        <!-- NEW: Skills Section -->
+        <section id="skills" style="margin-top: 40px;">
+            <h2>Technical Skills</h2>
+            <div class="project-grid">
+                <div class="card" style="text-align:center;">
+                    <h3>HTML5</h3>
+                    <p>Semantic Markup</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <h3>CSS3</h3>
+                    <p>Flexbox & Grid</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <h3>JavaScript</h3>
+                    <p>DOM Manipulation</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <h3>Python</h3>
+                    <p>Backend Logic</p>
+                </div>
+                <div class="card" style="text-align:center;">
+                    <h3>Java</h3>
+                    <p>OOP Concepts</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+       <!-- Projects Section -->
+<section id="projects" style="margin-top: 40px;">
+    <h2>My Projects</h2>
+    <div class="project-grid">
+        <div class="card">
+            <h3>Web master Webpage</h3>
+            <p>Shows my work and Interactive Demo.</p>
+            <br>
+            <!-- FIXED: Link to live website -->
+            <a href="https://web-master-work.netlify.app" target="_blank">
+                <button class="btn">View</button>
+            </a>
+        </div>
+        <div class="card">
+            <h3>To-Do List Webpage</h3>
+            <p>A task manager with local storage persistence.</p>
+            <br>
+            <!-- FIXED: Link to live website -->
+            <a href="https://todolist-gallery.netlify.app" target="_blank">
+                <button class="btn">View</button>
+            </a>
+        </div>
+        <div class="card">
+            <h3>Learning with fun</h3>
+            <p>A web page where you can learn general knowledge and read jokes.</p>
+            <br>
+            <!-- FIXED: Link to live website -->
+            <a href="https://learning-with-fun.netlify.app" target="_blank">
+                <button class="btn">View</button>
+            </a>
+        </div>
+        <div class="card">
+            <h3>Coming soon</h3>
+            <p>New projects are currently under development.</p>
+            <br>
+            <!-- Disabled button for coming soon -->
+            <button class="btn" style="background-color: #95a5a6; cursor: not-allowed;" disabled>Wait</button>
+        </div>
+    </div>
+</section>
+
+        <!-- Contact Section -->
+        <section id="contact" style="margin-top: 40px;">
+            <h2>Contact Me</h2>
+            <form class="contact-form" onsubmit="alert('Message Sent!'); return false;">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea rows="5" placeholder="Message"></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+        </section>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
